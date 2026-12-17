@@ -30,6 +30,9 @@ An end-to-end business intelligence project focused on analysing sales performan
 - Reseller performance analysis
 - Interactive multi-page Power BI dashboard
 
+  
+![AdventureWorks Sales Dashboard](Dashboard Screenshots/Executive Summary.PNG)
+
 **Tools:** Power BI, DAX, Power Query
 
 [View Complete AdventureWorks Project](https://github.com/bk26a/ADVENTUREWORKS-Sales-Performance-and-Revenue-Analytics)
