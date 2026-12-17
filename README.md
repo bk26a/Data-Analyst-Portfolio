@@ -31,30 +31,34 @@ An end-to-end business intelligence project focused on analysing sales performan
 - Interactive multi-page Power BI dashboard
 
 
+
 #### Dashboard Preview
 
-![Sales Overview](Dashboard%20Screenshots/AdventureWorks_Sales.png)
+##### Page 1 - Executive Summary
+
+![Executive Summary](Dashboard%20Screenshots/AdventureWorks_Executive_Summary.PNG)
 
 <details>
 <summary><b>View All AdventureWorks Dashboards</b></summary>
 
-#### Page 2 - Product Analysis
+##### Page 2 - Product Performance
 
-![Product Analysis](Dashboard%20Screenshots/AdventureWorks_Product.png)
+![Product Performance](Dashboard%20Screenshots/AdventureWorks_Product_Performance.PNG)
 
-#### Page 3 - Customer Analysis
+##### Page 3 - Customer Insights
 
-![Customer Analysis](Dashboard%20Screenshots/AdventureWorks_Customer.png)
+![Customer Insights](Dashboard%20Screenshots/AdventureWorks_Customer%20Insights.png)
 
-#### Page 4 - Geographical Analysis
+##### Page 4 - Geographical Analysis
 
-![Geographical Analysis](Dashboard%20Screenshots/AdventureWorks_Geography.png)
+![Geographical Analysis](Dashboard%20Screenshots/AdventureWorks_Geographical_Analysis.PNG)
 
-#### Page 5 - Reseller Performance
+##### Page 5 - Reseller Performance
 
-![Reseller Performance](Dashboard%20Screenshots/AdventureWorks_Reseller.png)
+![Reseller Performance](Dashboard%20Screenshots/AdventureWorks_Reseller_Performance.PNG)
 
 </details>
+
 
 
 
