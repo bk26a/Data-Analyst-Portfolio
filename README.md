@@ -31,7 +31,6 @@ An end-to-end business intelligence project focused on analysing sales performan
 - Interactive multi-page Power BI dashboard
 
   
-![AdventureWorks Sales Dashboard](Dashboard Screenshots/Executive Summary.PNG)
 
 **Tools:** Power BI, DAX, Power Query
 
