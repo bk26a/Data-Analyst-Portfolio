@@ -80,6 +80,13 @@ A retail analytics project focused on evaluating sales performance, product cate
 - Business insights and recommendations
 - Interactive Power BI dashboard
 
+  
+#### Dashboard Preview
+
+![Blinkit Retail Analytics](Dashboard%20Screenshots/Blinkit%20Analysis%20Dashboard.PNG)
+
+
+
 **Tools:** Power BI, Microsoft Excel, DAX, Power Query
 
 [View Complete Blinkit Project](https://github.com/bk26a/Blinkit-Retail-Analytics)
