@@ -1,2 +1,75 @@
-# -Data-Analyst-Portfolio-by-Barath-Karthikeyan
-A collection of data analytics projects showcasing my skills in Power BI, SQL, Excel, data visualization and business intelligence.
+
+# Barath Karthikeyan | Data Analyst Portfolio
+
+## About Me
+
+Aspiring Data Analyst passionate about transforming raw data into actionable business insights. Interested in business intelligence, data visualization, data modelling and analytical problem-solving.
+
+This portfolio showcases my hands-on data analytics projects, demonstrating my ability to analyse business problems, develop interactive dashboards and communicate meaningful insights.
+
+## Technical Skills
+
+- **Business Intelligence:** Power BI
+- **Data Analysis:** SQL, Microsoft Excel
+- **Data Modelling:** DAX, Power Query
+- **Data Processing:** Data Cleaning and Transformation
+- **Reporting:** Interactive Dashboards, KPI Analysis
+- **Documentation:** Business Requirements and Project Reports
+
+## Featured Projects
+
+### 01. AdventureWorks - Sales Performance and Revenue Analytics
+
+An end-to-end business intelligence project focused on analysing sales performance, revenue trends, customer behaviour and reseller performance.
+
+**Key Highlights:**
+- Sales and revenue performance analysis
+- Product performance analysis
+- Customer segmentation
+- Geographical revenue distribution
+- Reseller performance analysis
+- Interactive multi-page Power BI dashboard
+
+**Tools:** Power BI, DAX, Power Query
+
+[View Complete AdventureWorks Project](https://github.com/bk26a/ADVENTUREWORKS-Sales-Performance-and-Revenue-Analytics)
+
+---
+
+### 02. Blinkit - Retail Analytics
+
+A retail analytics project focused on evaluating sales performance, product categories, outlet characteristics and key business metrics to support data-driven decision-making.
+
+**Key Highlights:**
+- Retail sales performance analysis
+- Product category analysis
+- Outlet performance analysis
+- Key performance indicator monitoring
+- Business insights and recommendations
+- Interactive Power BI dashboard
+
+**Tools:** Power BI, Microsoft Excel, DAX, Power Query
+
+[View Complete Blinkit Project](https://github.com/bk26a/Blinkit-Retail-Analytics)
+
+---
+
+## Project Workflow
+
+1. Business Requirements Analysis
+2. Data Collection and Understanding
+3. Data Cleaning and Transformation
+4. Data Modelling
+5. DAX Measures and KPI Development
+6. Dashboard Design and Visualization
+7. Business Insights and Documentation
+
+## Connect With Me
+
+- [GitHub Profile](https://github.com/bk26a)
+
+Open to Data Analyst, Business Analyst and Business Intelligence opportunities.
+
+---
+
+Thank you for exploring my Data Analytics Portfolio!
