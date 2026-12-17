@@ -31,6 +31,33 @@ An end-to-end business intelligence project focused on analysing sales performan
 - Interactive multi-page Power BI dashboard
 
 
+#### Dashboard Preview
+
+![Sales Overview](Dashboard%20Screenshots/AdventureWorks_Sales.png)
+
+<details>
+<summary><b>View All AdventureWorks Dashboards</b></summary>
+
+#### Page 2 - Product Analysis
+
+![Product Analysis](Dashboard%20Screenshots/AdventureWorks_Product.png)
+
+#### Page 3 - Customer Analysis
+
+![Customer Analysis](Dashboard%20Screenshots/AdventureWorks_Customer.png)
+
+#### Page 4 - Geographical Analysis
+
+![Geographical Analysis](Dashboard%20Screenshots/AdventureWorks_Geography.png)
+
+#### Page 5 - Reseller Performance
+
+![Reseller Performance](Dashboard%20Screenshots/AdventureWorks_Reseller.png)
+
+</details>
+
+
+
 **Tools:** Power BI, DAX, Power Query
 
 [View Complete AdventureWorks Project](https://github.com/bk26a/ADVENTUREWORKS-Sales-Performance-and-Revenue-Analytics)
