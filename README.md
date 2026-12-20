@@ -52,6 +52,10 @@ metrics.
 - Outlet performance
 - Interactive business KPIs
 
+#### Dashboard Preview
+
+![Blinkit Retail Analytics Dashboard](Dashboard%20Screenshots/Blinkit%20Analysis%20Dashboard.PNG)
+
 [Explore Blinkit Project](Blinkit%20Retail%20Analytics/)
 
 ---
@@ -68,6 +72,10 @@ contribution and regional sales distribution.
 - ₹21.72 million in gross profit
 - 39.30% gross margin
 - Sport, brand and regional performance analysis
+
+#### Dashboard Preview
+
+![Decathlon Retail Analytics Dashboard](Dashboard%20Screenshots/Decothlon%20Dashboard%20Screenshot.PNG)
 
 [Explore Decathlon Project](Decathlon%20Retail%20Analytics/)
 
