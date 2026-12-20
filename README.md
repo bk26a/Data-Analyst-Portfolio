@@ -103,6 +103,26 @@ A retail analytics project focused on evaluating sales performance, product cate
 6. Dashboard Design and Visualization
 7. Business Insights and Documentation
 
+### Decathlon – Retail Sales and Profitability Analytics
+
+An interactive Power BI dashboard developed to analyze retail sales,
+profitability, year-over-year growth, regional sales distribution,
+and product and brand performance.
+
+**Key Highlights:**
+- ₹55.26M in YTD net sales with 24.3% YoY growth.
+- ₹21.72M in gross profit with a 39.30% gross margin.
+- Product, sport, brand and regional performance analysis.
+- Interactive KPI cards and dynamic filters.
+
+**Tools Used:** Power BI, Excel, Power Query, DAX, Data Modeling
+
+[View Full Project](https://github.com/bk26a/Decathlon-Retail-Sales-and-Profitability-Analytics)
+
+![Decathlon Dashboard](https://github.com/bk26a/Decathlon-Retail-Sales-and-Profitability-Analytics/blob/main/Dashboard%20Screenshots/Decothlon%20Dashboard%20Screenshot.PNG?raw=true)
+
+---
+
 ## Connect With Me
 
 - [GitHub Profile](https://github.com/bk26a)
