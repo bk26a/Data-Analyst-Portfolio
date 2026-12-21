@@ -36,6 +36,10 @@ distribution and reseller performance.
 - Geographical analysis
 - Reseller performance
 
+#### Executive Summary – Dashboard Preview
+
+![AdventureWorks Executive Summary](Dashboard%20Screenshots/AdventureWorks_Executive_Summary.PNG)
+
 [Explore AdventureWorks Project](AdventureWorks%20Sales%20Analytics/)
 
 ---
