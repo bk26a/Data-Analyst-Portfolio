@@ -107,7 +107,7 @@ dashboard screenshots and project documentation.
 
 ## Contact
 
-**Barath Karthikeyan**
+**Barath Karthikeyan | Data Analyst**
 
 - Email: officiallybka@gmail.com
 - GitHub: [bk26a](https://github.com/bk26a)
